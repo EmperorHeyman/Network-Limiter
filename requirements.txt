@@ -1,0 +1,4 @@
+# Runtime dependencies for the network_limiter library.
+# For the desktop GUI also install PyQt6 (see README / the [gui] extra).
+psutil>=5.9
+pydivert>=2.1
